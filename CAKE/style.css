@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #db99fa;
+} 
+
+a{
+    font-family:fantasy;
+    font-size: 40px;
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    color: pink;
+}
+
+li{
+    list-style: none;
+}
+
+ul{
+    border: 3px solid black;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+}
+
+header{
+    margin-top: 50px;
+    margin-left: 40px;
+    height: 800px;
+    position: relative;
+    font-family: fantasy;
+    font-size: 50px;
+}
+
+#cake1{
+    position: absolute;
+    left: 80rem;
+    bottom: 8rem;
+    border: 15px solid rgb(221, 99, 119);
+    border-radius: 30px;
+}
+
+#p1{
+    padding-top: 70px;
+    padding-left: 100px;
+    width: 1000px;
+    font-size: 30px;
+}
+
+#a1:hover{
+    color: rgb(235, 198, 233);
+}
+
+main{
+    height: 800px;
+    position: relative;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    margin-left:40px;
+}
+
+#cake2{
+    margin-top:40px;
+    bottom: 8rem;
+    border: 15px solid rgb(221, 99, 119);
+    border-radius: 30px;
+}
+
+#p2{
+    
+    width: 1200px;
+    position:absolute;
+    left: 40rem;
+    bottom: 10px;
+    font-size: 40px;
+}
+
+footer{
+    margin-top: 250px;
+    height: 200px;
+    border: 5px solid black;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
